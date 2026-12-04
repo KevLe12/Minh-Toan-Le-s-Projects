@@ -6,14 +6,14 @@ Two projects spanning PCB design and physical hardware. Start with **Vamora75** 
 
 | Project | Status | What to look at |
 | --- | --- | --- |
-| [Vamora75 — 75% mechanical keyboard](Vamora75/) | Circuit/PCB designed and rendered; **not manufactured or physically tested** | An on-board RP2040 and hot-swap sockets, with all SMT components on the bottom side |
+| [Vamora75 — 75% mechanical keyboard](Vamora75/) | Rev 2.0 PCB built and working with QMK | An on-board RP2040 and hot-swap sockets, with all SMT components on the bottom side |
 | [DAMNED — modular IoT display](DAMNED/) | Populated hardware photographed; sophomore-year class project | A modular ESP32-S3 platform combining a motor-driven pointer, RGB LEDs, and sensor interfaces |
 
 ## Vamora75 preview
 
-![Vamora75 PCB top — CAD render, not a manufactured board](Vamora75/images/pcb_top.png)
-
-![Vamora75 PCB underside — CAD render, not a manufactured board](Vamora75/images/pcb_bottom.png)
+| Rev 2.0 PCB, top | Rev 2.0 PCB, bottom |
+| --- | --- |
+| [![Top of the Vamora75 PCB](Vamora75/images/pcb_top.png)](Vamora75/images/pcb_top.png) | [![Underside of the Vamora75 PCB](Vamora75/images/pcb_bottom.png)](Vamora75/images/pcb_bottom.png) |
 
 **A useful design detail:** keeping the controller, supporting circuitry, diodes, and hot-swap sockets on the same side of the PCB consolidates SMT placement onto one face. Integrating the RP2040 also avoids a separate controller daughterboard and its header stack. [See the design and schematic →](Vamora75/)
 
