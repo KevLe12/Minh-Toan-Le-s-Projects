@@ -18,6 +18,6 @@ Two projects spanning PCB design and physical hardware. Start with **Vamora75** 
 
 ## DAMNED preview
 
-<a href="DAMNED/images/pcb-front.jpg"><img src="DAMNED/images/pcb-front.jpg" alt="Populated DAMNED class-project PCB" width="240"></a>
+<a href="DAMNED/images/pcb-front.jpg"><img src="DAMNED/images/pcb-front.jpg" alt="Populated DAMNED class-project PCB" width="300"></a>
 
 The base PCB is course hardware, marked **“Design: MPL”** on its underside. It is presented with that credit, without claiming sole authorship of the board. [See hardware photos and schematic →](DAMNED/)
